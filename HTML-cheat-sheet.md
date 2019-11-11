@@ -94,3 +94,14 @@ input example: `<input type="text" name="firstName">` (you can use type="email" 
 ```
 
 also `meta` tag is placed in the header, put there description and some key word, so when google scans your website - it looks there
+
+## Dropdowns
+```
+<label for="question">Security question: </label>
+    <select name="question" id="question">
+        <option value="q1">What is your favourite song?</option>
+        <option value="q2">Who da hell are u?</option>
+        <option value="q3">Do you really love me?</option>
+    </select>
+    <input type="text" id="answer" name="answer">
+```
